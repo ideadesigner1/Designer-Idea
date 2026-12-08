@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Idea Designer | Páginas Web y Soluciones Digitales para Negocios</title>
+  <!-- Tipografías modernas y cálidas -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <!-- NAVEGACIÓN -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        Idea<strong>Designer</strong>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#nosotros">Misión y Visión</a>
+        <a href="#paquetes">Paquetes</a>
+        <a href="#comparativa">Comparativa</a>
+        <a href="#demos">Ejemplos</a>
+        <a href="#contacto" class="btn-nav">Hablemos <span class="arrow">→</span></a>
+      </nav>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO CON CORTE DIAGONAL ESTILO STRIPE EN AZUL Y CELESTE -->
+  <section class="hero">
+    <div class="hero-bg-mesh"></div>
+    <div class="container hero-grid">
+      <div class="hero-text reveal">
+        <div class="pill-badge">
+          <span class="pulse-dot"></span> Diseño hecho a mano para negocios de nuestra localidad
+        </div>
+        <h1>Haz que tu negocio brille en internet y reciba clientes todos los días.</h1>
+        <p class="hero-subtitle">
+          Creamos páginas web claras, rápidas y económicas para comercios locales. Sin funciones enredadas ni rentas mensuales abusivas: tus clientes ven lo que ofreces y te escriben directo a tu WhatsApp.
+        </p>
+        <div class="hero-actions">
+          <a href="#paquetes" class="btn btn-primary btn-magnetic">
+            Ver paquetes económicos <span class="arrow">→</span>
+          </a>
+          <a href="#demos" class="btn btn-ghost">
+            Probar ejemplos reales
+          </a>
+        </div>
+        <div class="hero-trust">
+          <span>✓ Entrega llave en mano</span>
+          <span>✓ Soporte cercano y humano</span>
+          <span>✓ Sin costos ocultos</span>
+        </div>
+      </div>
+
+      <!-- COMPOSICIÓN 3D ESTILO STRIPE: PC + MÓVIL DE FLORERÍA -->
+      <div class="hero-showcase tilt-3d" data-tilt>
+        <!-- Ventana de Escritorio (PC) -->
+        <div class="mockup-desktop">
+          <div class="browser-bar">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <div class="url-bar">floreriabellavista.com</div>
+          </div>
+          <div class="desktop-body">
+            <div class="shop-header">
+              <div>
+                <span class="shop-tag">🌸 Florería Bella Vista</span>
+                <h3>Arreglos frescos entregados hoy mismo</h3>
+              </div>
+              <span class="status-open">● Abierto ahora</span>
+            </div>
+            <div class="shop-grid">
+              <div class="product-mini">
+                <div class="prod-img flower-1">💐</div>
+                <strong>Ramo Primavera</strong>
+                <span>Q 180 / $24</span>
+                <button type="button" class="mini-order-btn">Pedir por WhatsApp</button>
+              </div>
+              <div class="product-mini">
+                <div class="prod-img flower-2">🌹</div>
+                <strong>Caja 24 Rosas</strong>
+                <span>Q 290 / $38</span>
+                <button type="button" class="mini-order-btn">Pedir por WhatsApp</button>
+              </div>
+            </div>
+            <div class="shop-footer-info">
+              <span>📍 Calle Real 4-12, Centro</span>
+              <span>🕒 8:00 AM - 7:00 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Teléfono Móvil Flotante Superpuesto -->
+        <div class="mockup-mobile">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="phone-hero">
+              <span class="phone-badge">Pedido Rápido</span>
+              <h4>Florería Bella Vista</h4>
+              <p>Elige tu arreglo y reserva en 1 clic</p>
+            </div>
+            <div class="phone-card">
+              <div class="phone-item">
+                <span>🌻 Girasoles & Eucalipto</span>
+                <strong>$22</strong>
+              </div>
+              <div class="phone-item">
+                <span>🌷 Tulipanes Pastel</span>
+                <strong>$30</strong>
+              </div>
+            </div>
+            <div class="phone-wa-btn">
+              <span>💬 Reservar por WhatsApp</span>
+            </div>
+            <div class="phone-socials">
+              <span>Instagram</span> • <span>Ubicación</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRESENTACIÓN, MISIÓN Y VISIÓN -->
+  <section class="about-section" id="nosotros">
+    <div class="container">
+      <div class="intro-box reveal">
+        <span class="section-eyebrow">Quiénes somos</span>
+        <h2>Tecnología sencilla con trato humano, pensada para nuestra gente.</h2>
+        <p>
+          Sabemos el esfuerzo que cuesta levantar un negocio local cada mañana. Muchas agencias ofrecen sistemas carísimos y llenos de botones que nadie usa. Nosotros nacimos con una idea distinta: crear herramientas digitales honestas, fáciles de entender y accesibles para que tiendas, cafeterías, clínicas, talleres y emprendedores locales tengan presencia profesional sin complicaciones.
+        </p>
+      </div>
+
+      <div class="mv-grid">
+        <div class="mv-card reveal tilt-3d" data-tilt>
+          <div class="mv-icon">🎯</div>
+          <h3>Nuestra Misión</h3>
+          <p>
+            Impulsar el crecimiento de los pequeños negocios de nuestra localidad mediante soluciones web prácticas, económicas y personalizadas, eliminando las barreras técnicas para que cada emprendedor pueda mostrar su trabajo y conectar fácilmente con sus clientes.
+          </p>
+        </div>
+        <div class="mv-card reveal tilt-3d" data-tilt>
+          <div class="mv-icon">🔭</div>
+          <h3>Nuestra Visión</h3>
+          <p>
+            Convertirnos en el aliado digital de confianza de los comercios locales, construyendo una comunidad donde cada negocio —sin importar su tamaño— cuente con herramientas modernas, respaldo humano constante y presencia sólida en internet.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE PAQUETES -->
+  <section class="packages-section" id="paquetes">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Planes transparentes</span>
+        <h2>Elige el impulso ideal para tu negocio</h2>
+        <p>Sin letras pequeñas ni pagos sorpresa. Empieza con lo esencial y escala cuando tu negocio crezca.</p>
+      </div>
+
+      <div class="packages-grid">
+        <!-- PAQUETE 1 -->
+        <article class="pkg-card reveal tilt-3d" data-tilt>
+          <div class="pkg-top">
+            <span class="pkg-badge">Ideal para empezar</span>
+            <h3>Paquete 1: Impulso Local</h3>
+            <p class="pkg-desc">La solución rápida y económica para que te encuentren en internet y te contacten al instante.</p>
+            <div class="pkg-price">
+              <span class="amount">250</span>
+              <span class="period">pago único inicial</span>
+            </div>
+          </div>
+          <ul class="pkg-features">
+            <li><strong>Página web profesional</strong> adaptada a celulares y computadoras.</li>
+            <li><strong>Vitrina digital:</strong> muestra precios, fotos, horarios y mapa de ubicación.</li>
+            <li><strong>Botón directo a WhatsApp</strong> para reservas y pedidos en un clic.</li>
+            <li><strong>Conexión con redes sociales</strong> (Instagram, Facebook, TikTok).</li>
+            <li><strong>Alojamiento web gratuito</strong> (0 costos mensuales de servidor).</li>
+            <li><strong>Soporte y garantía por 6 meses:</strong> revisiones técnicas y solución de problemas.</li>
+            <li><strong>Hasta 3 actualizaciones al mes</strong> a solicitud (precios, fotos, horarios).</li>
+            <li><strong>Entrega total:</strong> todas las credenciales son 100% tuyas.</li>
+          </ul>
+          <a href="#contacto" class="btn btn-outline-blue btn-block select-pkg" data-pkg="Paquete 1: Impulso Local (250)">
+            Elegir Paquete 1 <span class="arrow">→</span>
+          </a>
+        </article>
+
+        <!-- PAQUETE 2 (DESTACADO) -->
+        <article class="pkg-card featured reveal tilt-3d" data-tilt>
+          <div class="popular-ribbon">Más recomendado</div>
+          <div class="pkg-top">
+            <span class="pkg-badge badge-sky">Mayor automatización</span>
+            <h3>Paquete 2: Negocio Conectado</h3>
+            <p class="pkg-desc">Para negocios con mayor movimiento que buscan organizar sus datos y atender clientes 24/7.</p>
+            <div class="pkg-price">
+              <span class="amount">500</span>
+              <span class="period">pago único inicial</span>
+            </div>
+          </div>
+          <ul class="pkg-features">
+            <li><strong>Todo lo incluido en el Paquete 1.</strong></li>
+            <li><strong>Chatbot en WhatsApp Business o Telegram:</strong> responde preguntas frecuentes y guía clientes automáticamente.</li>
+            <li><strong>Sistema de registro de datos:</strong> organiza pedidos, citas o clientes sin perder información.</li>
+            <li><strong>Hasta 5 actualizaciones al mes</strong> para renovar promociones y catálogo.</li>
+            <li><strong>Soporte y garantía extendida a 1 año completo</strong> sin costos extra.</li>
+          </ul>
+          <a href="#contacto" class="btn btn-primary btn-block select-pkg" data-pkg="Paquete 2: Negocio Conectado (500)">
+            Elegir Paquete 2 <span class="arrow">→</span>
+          </a>
+        </article>
+
+        <!-- PAQUETE 3 -->
+        <article class="pkg-card reveal tilt-3d" data-tilt>
+          <div class="pkg-top">
+            <span class="pkg-badge">A la medida</span>
+            <h3>Paquete 3: Control Total</h3>
+            <p class="pkg-desc">Para negocios consolidados que buscan marca propia, dominio oficial y respaldo en la nube.</p>
+            <div class="pkg-price">
+              <span class="amount">800</span>
+              <span class="period">pago único inicial</span>
+            </div>
+          </div>
+          <ul class="pkg-features">
+            <li><strong>Todo lo incluido en los Paquetes 1 y 2.</strong></li>
+            <li><strong>Dominio personalizado incluido el 1er año</strong> (ej. <em>www.tunegocio.com</em>; luego solo pagas renovación anual).</li>
+            <li><strong>Diseño 100% exclusivo y a la medida</strong> adaptado a la identidad de tu marca.</li>
+            <li><strong>Información segura en la nube:</strong> consulta tus registros desde cualquier lugar.</li>
+            <li><strong>Hasta 10 actualizaciones al mes</strong> a petición del cliente.</li>
+            <li><strong>Soporte VIP extendido a 18 meses</strong> (1 año y medio de respaldo prioritario).</li>
+          </ul>
+          <a href="#contacto" class="btn btn-outline-blue btn-block select-pkg" data-pkg="Paquete 3: Control Total (800)">
+            Elegir Paquete 3 <span class="arrow">→</span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUMEN COMPARATIVO RÁPIDO -->
+  <section class="compare-section" id="comparativa">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">De un vistazo</span>
+        <h2>Resumen comparativo rápido</h2>
+        <p>Compara fácilmente qué incluye cada nivel para tomar la mejor decisión.</p>
+      </div>
+
+      <div class="table-wrapper reveal">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Característica</th>
+              <th>Paquete 1<br><small>Impulso Local</small></th>
+              <th class="col-highlight">Paquete 2<br><small>Negocio Conectado</small></th>
+              <th>Paquete 3<br><small>Control Total</small></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Inversión</strong></td>
+              <td><strong>250</strong></td>
+              <td class="col-highlight"><strong>500</strong></td>
+              <td><strong>800</strong></td>
+            </tr>
+            <tr>
+              <td>Página web + reservas por WhatsApp</td>
+              <td><span class="check">✓</span> Incluido</td>
+              <td class="col-highlight"><span class="check">✓</span> Incluido</td>
+              <td><span class="check">✓</span> Incluido</td>
+            </tr>
+            <tr>
+              <td>Tiempo de soporte y garantía</td>
+              <td>6 meses</td>
+              <td class="col-highlight">1 año</td>
+              <td>1 año y medio (18 meses)</td>
+            </tr>
+            <tr>
+              <td>Actualizaciones / cambios incluidos</td>
+              <td>Hasta 3 al mes</td>
+              <td class="col-highlight">Hasta 5 al mes</td>
+              <td>Hasta 10 al mes</td>
+            </tr>
+            <tr>
+              <td>Chatbot (WhatsApp Business o Telegram)</td>
+              <td><span class="dash">—</span></td>
+              <td class="col-highlight"><span class="check">✓</span> Incluido</td>
+              <td><span class="check">✓</span> Incluido</td>
+            </tr>
+            <tr>
+              <td>Registro y organización de datos</td>
+              <td><span class="dash">—</span></td>
+              <td class="col-highlight"><span class="check">✓</span> Incluido</td>
+              <td><span class="check">✓</span> En la nube</td>
+            </tr>
+            <tr>
+              <td>Dominio propio (<em>www.tunegocio.com</em>)</td>
+              <td><span class="dash">—</span></td>
+              <td class="col-highlight"><span class="dash">—</span></td>
+              <td><span class="check">✓</span> Incluido el 1er año</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SITIOS DE EJEMPLO / DEMOSTRACIONES INTERACTIVAS -->
+  <section class="demos-section" id="demos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Demostraciones en vivo</span>
+        <h2>Mira cómo luciría tu negocio</h2>
+        <p>Cambia entre rubros y dispositivos para ver la experiencia real que tendrán tus clientes.</p>
+      </div>
+
+      <!-- Selector de Demo -->
+      <div class="demo-controls reveal">
+        <button class="demo-tab active" data-demo="floreria">🌸Florería Local</button>
+        <button class="demo-tab" data-demo="cafeteria">☕Cafetería & Panadería</button>
+      </div>
+
+      <div class="demo-stage reveal">
+        <!-- Vista Escritorio Simulada -->
+        <div class="demo-window">
+          <div class="browser-bar">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <div class="url-bar" id="demo-url">https://floreriabellavista.github.io</div>
+          </div>
+          <div class="demo-content" id="demo-content">
+            <!-- Se llena dinámicamente con JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE CONTACTO (WHATSAPP, INSTAGRAM Y CORREO) -->
+  <section class="contact-section" id="contacto">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-eyebrow">Hablemos sin compromiso</span>
+          <h2>¿Listo para darle presencia digital a tu negocio?</h2>
+          <p>
+            Escríbeme por el medio que te resulte más cómodo. Cuéntame a qué se dedica tu negocio y te asesoro sin ningún compromiso sobre qué paquete te conviene más.
+          </p>
+
+          <div class="direct-channels">
+                <!-- Reemplaza el número 50200000000 con tu número real -->
+                <a href="https://wa.me/50200000000?text=Hola,%20me%20interesa%20informaci%C3%B3n%20sobre%20las%20p%C3%A1ginas%20web%20para%20negocios" target="_blank" rel="noopener" class="channel-card wa-card">
+                    <div class="channel-icon wa-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                        <path d="M20.52 3.48A11.82 11.82 0 0 0 12.04 0C5.46 0 .1 5.36.1 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.28-1.65a11.9 11.9 0 0 0 5.76 1.47h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.47-8.4zm-8.47 18.33h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.87 9.87 0 0 1-1.51-5.26C2.11 6.47 6.56 2.02 12.05 2.02c2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 7c0 5.48-4.46 9.89-9.88 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+                    </svg>
+                    </div>
+                    <div>
+                    <strong>Escríbeme por WhatsApp</strong>
+                    <span>Respuesta rápida • Atención directa</span>
+                    </div>
+                    <span class="arrow">→</span>
+                </a>
+
+                <!-- Reemplaza tuusuario con tu usuario real de Instagram -->
+                <a href="https://instagram.com/" target="_blank" rel="noopener" class="channel-card ig-card">
+                    <div class="channel-icon ig-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                        <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+                    </svg>
+                    </div>
+                    <div>
+                    <strong>Sígueme en Instagram</strong>
+                    <span>@impulsolocal.web • Mira más diseños</span>
+                    </div>
+                    <span class="arrow">→</span>
+                </a>
+
+                <a href="mailto:contacto@impulsolocal.com" class="channel-card mail-card">
+                    <div class="channel-icon mail-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                        <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+                    </svg>
+                    </div>
+                    <div>
+                    <strong>Correo electrónico directo</strong>
+                    <span>contacto@impulsolocal.com</span>
+                    </div>
+                    <span class="arrow">→</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- FORMULARIO DE CONTACTO POR CORREO -->
+        <div class="contact-form-card reveal">
+          <h3>Envíame un mensaje por correo</h3>
+          <p>Completa estos datos breves y me pondré en contacto contigo hoy mismo.</p>
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="client-name">Tu nombre</label>
+              <input type="text" id="client-name" placeholder="Ej. María Gómez" required />
+            </div>
+            <div class="form-group">
+              <label for="business-name">Nombre de tu negocio</label>
+              <input type="text" id="business-name" placeholder="Ej. Cafetería El Rincón" required />
+            </div>
+            <div class="form-group">
+              <label for="client-email">Tu correo electrónico</label>
+              <input type="email" id="client-email" placeholder="tu@correo.com" required />
+            </div>
+            <div class="form-group">
+              <label for="pkg-select">Paquete de interés</label>
+              <select id="pkg-select">
+                <option value="Paquete 1: Impulso Local (250)">Paquete 1: Impulso Local (250)</option>
+                <option value="Paquete 2: Negocio Conectado (500)" selected>Paquete 2: Negocio Conectado (500)</option>
+                <option value="Paquete 3: Control Total (800)">Paquete 3: Control Total (800)</option>
+                <option value="Aún no estoy seguro / Quiero asesoría">Aún no estoy seguro / Quiero asesoría</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="client-msg">¿Qué te gustaría mostrar en tu página?</label>
+              <textarea id="client-msg" rows="3" placeholder="Ej. Quiero mostrar mi menú, horarios y un botón para que me pidan por WhatsApp..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              Enviar consulta por correo <span class="arrow">→</span>
+            </button>
+            <p class="form-feedback" id="form-feedback"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <a href="#" class="brand footer-brand">
+          <span class="brand-dot"></span>
+          Impulso<strong>Local</strong>
+        </a>
+        <p>Soluciones web accesibles hechas con dedicación para comercios de nuestra comunidad.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#nosotros">Misión y Visión</a>
+        <a href="#paquetes">Paquetes</a>
+        <a href="#demos">Ejemplos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 ImpulsoLocal. Todos los derechos reservados.</span>
+    </div>
+  </footer>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>
