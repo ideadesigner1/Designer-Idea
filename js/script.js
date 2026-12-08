@@ -385,7 +385,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const pkg = document.getElementById("pkg-select").value;
     const message = document.getElementById("client-msg").value.trim();
 
-    const myEmail = "contacto@impulsolocal.com";
+    const myEmail = "ideadesigner17@gmail.com";
     const subject = encodeURIComponent(`Consulta Web - ${business} (${pkg})`);
     const body = encodeURIComponent(
       `Hola, me gustaría información sobre una página web.\n\n` +
