@@ -400,3 +400,24 @@ document.addEventListener("DOMContentLoaded", () => {
     window.location.href = `mailto:${myEmail}?subject=${subject}&body=${body}`;
   });
 });
+
+
+// Seccion de Funcion de animacion de Mision y Vision
+document.addEventListener("DOMContentLoaded", () => {
+  const flipCards = document.querySelectorAll(".flip-card");
+
+  flipCards.forEach((card) => {
+    const toggleFlip = () => {
+      card.classList.toggle("is-flipped");
+    };
+
+    card.addEventListener("click", toggleFlip);
+
+    card.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        toggleFlip();
+      }
+    });
+  });
+});
