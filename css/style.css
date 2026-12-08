@@ -647,17 +647,21 @@ section {
   position: relative;
 }
 
+.packages-section .container {
+  max-width: 1320px;
+}
+
 .packages-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 26px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
   align-items: stretch;
 }
 
 .pkg-card {
   background: var(--white);
   border-radius: var(--radius-lg);
-  padding: 32px 28px;
+  padding: 26px 20px;
   border: 1px solid var(--border-subtle);
   box-shadow: var(--shadow-soft);
   display: flex;
@@ -676,18 +680,18 @@ section {
 .popular-ribbon {
   position: absolute;
   top: -13px;
-  right: 24px;
+  right: 18px;
   background: linear-gradient(90deg, var(--blue-primary), var(--sky-accent));
   color: var(--white);
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   font-weight: 700;
-  padding: 4px 14px;
+  padding: 4px 12px;
   border-radius: 999px;
 }
 
 .pkg-badge {
   display: inline-block;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 600;
   background: #f1f5f9;
   color: var(--text-muted);
@@ -701,49 +705,60 @@ section {
   color: var(--blue-primary);
 }
 
+.badge-custom {
+  background: #e0f2fe;
+  color: var(--navy);
+}
+
 .pkg-card h3 {
-  font-size: 1.35rem;
+  font-size: 1.2rem;
   margin-bottom: 8px;
 }
 
 .pkg-desc {
-  font-size: 0.92rem;
+  font-size: 0.88rem;
   color: var(--text-muted);
-  margin-bottom: 20px;
+  margin-bottom: 18px;
 }
 
 .pkg-price {
-  padding-bottom: 20px;
-  margin-bottom: 20px;
+  padding-bottom: 18px;
+  margin-bottom: 18px;
   border-bottom: 1px solid var(--border-subtle);
   display: flex;
   align-items: baseline;
-  gap: 8px;
+  gap: 6px;
+  flex-wrap: wrap;
 }
 
 .pkg-price .amount {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 2.6rem;
+  font-size: 2.2rem;
   font-weight: 800;
   color: var(--navy);
 }
 
+.pkg-price .custom-amount {
+  font-size: 1.75rem;
+  color: var(--blue-primary);
+}
+
 .pkg-price .period {
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   color: var(--text-muted);
 }
 
 .pkg-features {
   list-style: none;
-  margin-bottom: 28px;
+  margin-bottom: 24px;
   flex-grow: 1;
 }
 
 .pkg-features li {
   position: relative;
-  padding-left: 24px;
-  margin-bottom: 12px;
-  font-size: 0.92rem;
+  padding-left: 22px;
+  margin-bottom: 10px;
+  font-size: 0.88rem;
   color: var(--text-muted);
 }
 
@@ -758,6 +773,23 @@ section {
 
 .pkg-features li strong {
   color: var(--navy);
+}
+
+/* Adaptación en pantallas medianas y móviles */
+@media (max-width: 1100px) {
+  .packages-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pkg-card.featured {
+    transform: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .packages-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* =========================================================
